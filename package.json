@@ -1,0 +1,30 @@
+{
+    "name": "yuna_front",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vue-tsc -b && vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@faker-js/faker": "^10.2.0",
+        "@ionic/vue": "^8.7.16",
+        "@ionic/vue-router": "^8.7.16",
+        "@primevue/themes": "^4.5.4",
+        "axios": "^1.13.2",
+        "pinia": "^3.0.4",
+        "primevue": "^4.5.4",
+        "vue": "^3.5.26",
+        "vue-router": "^4.6.4"
+    },
+    "devDependencies": {
+        "@types/node": "^25.0.7",
+        "@vitejs/plugin-vue": "^6.0.3",
+        "sass": "^1.97.2",
+        "typescript": "^5.9.3",
+        "vite": "^7.3.1",
+        "vue-tsc": "^3.2.2"
+    }
+}

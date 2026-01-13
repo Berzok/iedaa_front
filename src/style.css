@@ -1,0 +1,127 @@
+/* Variables CSS Ionic pour le thème vaporwave */
+:root {
+    /* Couleurs primaires vaporwave */
+    --ion-color-primary: #ff6ec7;
+    --ion-color-primary-rgb: 255, 110, 199;
+    --ion-color-primary-contrast: #ffffff;
+    --ion-color-primary-contrast-rgb: 255, 255, 255;
+    --ion-color-primary-shade: #e061af;
+    --ion-color-primary-tint: #ff7dcc;
+
+    /* Couleurs secondaires cyan */
+    --ion-color-secondary: #01cdfe;
+    --ion-color-secondary-rgb: 1, 205, 254;
+    --ion-color-secondary-contrast: #000000;
+    --ion-color-secondary-contrast-rgb: 0, 0, 0;
+    --ion-color-secondary-shade: #01b4e0;
+    --ion-color-secondary-tint: #1ad2fe;
+
+    /* Couleur tertiaire violet */
+    --ion-color-tertiary: #b967ff;
+    --ion-color-tertiary-rgb: 185, 103, 255;
+    --ion-color-tertiary-contrast: #ffffff;
+    --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+    --ion-color-tertiary-shade: #a35be0;
+    --ion-color-tertiary-tint: #c076ff;
+
+    /* Arrière-plan général */
+    --ion-background-color: #1a0a2e;
+    --ion-background-color-rgb: 26, 10, 46;
+
+    /* Texte */
+    --ion-text-color: #ffffff;
+    --ion-text-color-rgb: 255, 255, 255;
+
+    /* Couleurs des surfaces/cartes */
+    --ion-card-background: #16213e;
+
+    /* Toolbar */
+    --ion-toolbar-background: linear-gradient(135deg, #1a0a2e 0%, #16213e 100%);
+    --ion-toolbar-color: #ff6ec7;
+
+    /* Items */
+    --ion-item-background: rgba(22, 33, 62, 0.6);
+    --ion-item-border-color: #01cdfe;
+
+    /* Font */
+    font-family: 'Courier New', monospace, Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* Styles globaux pour les éléments HTML */
+body {
+    background: linear-gradient(180deg, #1a0a2e 0%, #16213e 50%, #0f3460 100%);
+    background-attachment: fixed;
+}
+
+ion-app {
+    background: linear-gradient(180deg, #1a0a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+/* Effet néon sur les titres */
+h1, h2, h3, h4, h5, h6 {
+    color: #ff6ec7;
+    text-shadow: 0 0 10px rgba(255, 110, 199, 0.8), 0 0 20px rgba(185, 103, 255, 0.6);
+}
+
+/* Boutons Ionic */
+ion-button {
+    --background: linear-gradient(135deg, #b967ff 0%, #ff6ec7 100%);
+    --border-radius: 8px;
+    --box-shadow: 0 0 15px rgba(1, 205, 254, 0.5);
+}
+
+ion-button:hover {
+    --box-shadow: 0 0 25px rgba(255, 110, 199, 0.8), 0 0 35px rgba(1, 205, 254, 0.5);
+}
+
+/* Cards */
+ion-card {
+    --background: rgba(22, 33, 62, 0.8);
+    border: 2px solid #01cdfe;
+    box-shadow: 0 0 20px rgba(1, 205, 254, 0.3);
+}
+
+/* Items */
+ion-item {
+    --background: rgba(22, 33, 62, 0.6);
+    --border-color: rgba(1, 205, 254, 0.3);
+    --color: #ffffff;
+}
+
+/* Inputs */
+ion-input, ion-textarea {
+    --background: rgba(22, 33, 62, 0.8);
+    --color: #ffffff;
+    --placeholder-color: #01cdfe;
+    --border-color: #01cdfe;
+}
+
+/* Liens */
+a {
+    color: #01cdfe;
+    text-shadow: 0 0 10px rgba(1, 205, 254, 0.8);
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #ff6ec7;
+    text-shadow: 0 0 15px rgba(255, 110, 199, 0.8);
+}
+
+/* Content */
+ion-content {
+    --background: linear-gradient(180deg, #1a0a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+/* Header/Toolbar avec effet néon */
+ion-header ion-toolbar {
+    --background: linear-gradient(135deg, #1a0a2e 0%, #16213e 100%);
+    --color: #ff6ec7;
+    border-bottom: 2px solid #01cdfe;
+    box-shadow: 0 0 20px rgba(1, 205, 254, 0.4);
+}
+
+ion-title {
+    color: #ff6ec7;
+    text-shadow: 0 0 15px rgba(255, 110, 199, 0.8);
+}
